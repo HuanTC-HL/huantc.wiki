@@ -1,6 +1,5 @@
 # Welcome to the huantc wiki!
 
-```javascript
 # Infrastructure 
 ## Practice building infrastructure in information technology systems 
 ### Project to replace switching equipment for external enterprise systems
