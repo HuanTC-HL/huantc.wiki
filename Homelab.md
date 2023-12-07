@@ -28,6 +28,7 @@
 - Check that the services on the server are working again
 #### Step 5: Make the network cables beautiful and neat
 - Reattach and lock the network cable management bars, bundle the network cables, remove the marked number labels, reapply new labels and mark according to the diagram
+
 ```javascript
 ```console.log("If a problem occurs, the system needs to be returned")
 
