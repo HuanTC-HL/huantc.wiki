@@ -6,7 +6,7 @@
 #### Step 1: Plan prepare
 - Survey connection diagrams between network devices in systems (Port, Cable LAN)
 - Survey the configuration of the device network
-``huantc
+`huantc`
 
 
 # Network Infrastructure 
