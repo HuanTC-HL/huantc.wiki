@@ -14,8 +14,7 @@ This is knowledge drawn from practice and I rewrite it every day to keep for mys
 - Simulator tested in the office to see if the configuration worked properly
 - Check how much `U` the device takes up, check and arrange it properly in the rack.
 ### Step 2: Start engineering the project
-- Label the Cables attached to the Port in order to convert the port from the old device to the new device
-### `Example: Cable numbered 39 is attached to Server IBM 1 (which may be attached to Port #1 on the device) So i will number 1 and paste it on the cable.`
+- Label the Cables attached to the Port in order to convert the port from the old device to the new device `Example: Cable numbered 39 is attached to Server IBM 1 (which may be attached to Port #1 on the device) So i will number 1 and paste it on the cable.`
 - Install the new equipment in the appropriate rack as previously arranged and marked
 - Switch ports have been numbered 1,2,3,4... attach to the new devices according to the planned and diagram
 - Remove the network cable management bars and avoid damaging the current running network cables
