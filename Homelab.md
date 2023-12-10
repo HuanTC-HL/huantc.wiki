@@ -9,7 +9,7 @@ This is knowledge drawn from practice and I rewrite it every day to keep for mys
 - Learn about information about the new device, how to configure settings on the new device
 - Check and test new equipment `warranty information, source, origin, brand,...`
 - Check and copy the active configuration on enterprise devices
-- Prepare supporting equipment such as `labeling machine, tape, multi-purpose tool set, lan cable, 2m console cable, laptop, RJ45 network bead cap, RJ45 network head box, network cable tester...`
+- Prepare supporting equipment such as `labeling machine, tape, multi-purpose tool set, lan cable, 3m console cable, laptop, RJ45 network bead cap, RJ45 network head box, network cable tester...`
 - The configuration settings on the new device are the same as the current one on the active business side
 - Simulator tested in the office to see if the configuration worked properly
 - Check how much `U` the device takes up, check and arrange it properly in the rack.
@@ -29,5 +29,12 @@ This is knowledge drawn from practice and I rewrite it every day to keep for mys
 - Reattach and lock the network cable management bars, bundle the network cables, remove the marked number labels, reapply new labels and mark according to the diagram
 
 # Network Infrastructure
+## The project marks ports on cables and records descriptions on interface ports
+- Step 1: Check how the old tags on the cables are being noted
+- Step 2: Check the interface ports on the network device and VLAN
+- Step 3: System downtime notifications
+- Step 4: Withdraw each port carefully & handle the server area first
+- Step 5: Mark with a new label ` Example: ASW1 - ASW2 => P45 To ASW2 P15, conversely P15 To ASW1 P45 `
+- Step 6: Note down the description in the configuration on the interface ports of the network devices
 
 # System Administrator 
