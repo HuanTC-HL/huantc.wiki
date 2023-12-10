@@ -1,4 +1,5 @@
 # Welcome to the huantc wiki!
+This is knowledge drawn from practice and I rewrite it every day to keep for myself, so this resource is limited, everyone can watch it for fun, if there are any errors, please forgive me. . Thanks to everyone
 
 # Infrastructure 
 ## Practice building infrastructure in information technology systems 
