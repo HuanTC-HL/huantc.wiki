@@ -29,7 +29,6 @@ This is knowledge drawn from practice and I rewrite it every day to keep for mys
 ### Step 5: Make the network cables beautiful and neat
 - Reattach and lock the network cable management bars, bundle the network cables, remove the marked number labels, reapply new labels and mark according to the diagram
 
-# Network Infrastructure 
-## Build connection network for system information technology network
+# Network Infrastructure
 
 # System Administrator 
