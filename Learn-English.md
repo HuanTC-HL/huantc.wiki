@@ -1,4 +1,4 @@
-# Welcome to huantc's English class
+# Welcome to Huantc's English class
 `This is a class specifically for Huantc so it is not for people with professional experience. Thanks for checking it out!!!`
 ## Steps to learn vocabulary naturally
 - Step 1: Observe the picture, list the vocabulary in the picture
